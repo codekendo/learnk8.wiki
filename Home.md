@@ -17,17 +17,14 @@ Welcome to the learnk8 wiki!
                     text-align: center;
                     padding: 15px;
                 }
-
                 .example::after {
                     content: 'You are using a light theme';
                 }
-
                 @media (prefers-color-scheme: dark) {
                     .example {
                         background: #323232;
                         color: white;
                     }
-
                     .example::after {
                         content: 'Welcome to the dark side';
                     }
